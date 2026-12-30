@@ -1,6 +1,6 @@
 {
   "lastVersion": 26123001,
   "minVersion": 26123001,
-  "changelog": "Тест",
+  "changelog": "Что нового в AnixartEX (26123001):\n\n• Динамическая тема — добавлены Monet, AMOLED Monet (Android 12+) и режим M3 Expressive (BETA).\n• Активация спонсорства и снятие ограничений релизов — гибкая настройка в «Настройках AnixartEX».\n• Сторонние видеоисточники — поддержка AnimeLib (озвучка до 4K) во встроенном плеере с синхронизацией истории просмотров Anixart.\n• Сторонние сервисы — рейтинги Shikimori и MyAnimeList, список персонажей по ролям и полная карточка персонажа на странице релиза.\n• Сеть и защита — встроенный DNS-over-HTTPS (DoH), прокси-сервер (HTTP / SOCKS5), блокировка приложения по биометрии/PIN и отключение телеметрии.\n• Прочее — встроенные OTA-обновления, управление снегопадом и обновлённый экран «Об AnixartEX»."
   "downloadLink": "https://github.com/shshirakawa/AnixartEX-Lab/releases/download/26122901/AnixartEX-v11.3-build.apk"
 }
