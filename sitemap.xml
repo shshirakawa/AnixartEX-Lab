@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://anixartex.shshirakawa.com/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://anixartex.shshirakawa.com/assets/sc1.jpg</image:loc>
+      <image:title>AnixartEX — обзор возможностей форка Anixart для Android</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anixartex.shshirakawa.com/assets/shot-player.jpg</image:loc>
+      <image:title>Встроенный плеер 2160p 4K в AnixartEX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anixartex.shshirakawa.com/assets/shot-sources.jpg</image:loc>
+      <image:title>Сторонние источники и выбор озвучки 4K в AnixartEX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anixartex.shshirakawa.com/assets/shot-ratings.jpg</image:loc>
+      <image:title>Рейтинги Shikimori и MyAnimeList в AnixartEX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anixartex.shshirakawa.com/assets/shot-characters.jpg</image:loc>
+      <image:title>Список персонажей по ролям в AnixartEX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anixartex.shshirakawa.com/assets/shot-character.jpg</image:loc>
+      <image:title>Карточка персонажа в AnixartEX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anixartex.shshirakawa.com/assets/shot-settings.jpg</image:loc>
+      <image:title>Настройки AnixartEX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anixartex.shshirakawa.com/assets/shot-doh.jpg</image:loc>
+      <image:title>DNS-over-HTTPS (DoH) в AnixartEX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anixartex.shshirakawa.com/assets/shot-themes.jpg</image:loc>
+      <image:title>Темы AMOLED Monet и M3 Expressive в AnixartEX</image:title>
+    </image:image>
+  </url>
+</urlset>
