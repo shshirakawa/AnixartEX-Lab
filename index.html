@@ -67,6 +67,7 @@
         "screenshot": [
           "https://anixartex.shshirakawa.com/assets/sc1.jpg",
           "https://anixartex.shshirakawa.com/assets/shot-player.jpg",
+          "https://anixartex.shshirakawa.com/assets/shot-next-episode.jpg",
           "https://anixartex.shshirakawa.com/assets/shot-ratings.jpg",
           "https://anixartex.shshirakawa.com/assets/shot-character.jpg",
           "https://anixartex.shshirakawa.com/assets/shot-doh.jpg",
@@ -513,9 +514,22 @@
 
     .shots-grid-video {
       display: grid;
-      grid-template-columns: 2.32fr 1fr;
+      grid-template-columns: 2.54fr 1fr;
       gap: 20px;
       align-items: start;
+    }
+
+    .shots-grid-shiki {
+      display: grid;
+      grid-template-columns: 0.95fr 1fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .shots-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
     }
 
     .shot {
@@ -542,7 +556,8 @@
       object-fit: cover;
     }
 
-    .shots-grid .shot-frame img {
+    .shots-grid .shot-frame img,
+    .shots-grid-shiki > .shot .shot-frame img {
       aspect-ratio: 720 / 1480;
     }
 
@@ -551,7 +566,15 @@
     }
 
     .shot-compact .shot-frame img {
-      aspect-ratio: 720 / 770;
+      aspect-ratio: 720 / 842;
+    }
+
+    .shot-next .shot-frame img {
+      aspect-ratio: 1080 / 802;
+    }
+
+    .shot-rate .shot-frame img {
+      aspect-ratio: 720 / 894;
     }
 
     .shot figcaption {
@@ -866,7 +889,8 @@
       .app-lockup { gap: 14px; margin-bottom: 20px; }
       .app-icon { width: 54px; height: 54px; }
       .shots-grid-video { grid-template-columns: 1fr; }
-      .shots-grid { grid-template-columns: 1fr; gap: 24px; max-width: 340px; margin: 0 auto; }
+      .shots-grid,
+      .shots-grid-shiki { grid-template-columns: 1fr; gap: 24px; max-width: 340px; margin: 0 auto; }
       .tabs { max-width: 100%; overflow-x: auto; }
     }
   </style>
@@ -939,7 +963,7 @@
         </div>
 
         <div class="showcase" data-lightbox="assets/sc1.jpg" role="button" tabindex="0" aria-label="Увеличить обзор AnixartEX">
-          <img src="assets/sc1.jpg" width="1600" height="900" alt="Обзор AnixartEX: плеер 2160p 4K, рейтинги Shikimori и MyAnimeList, персонажи, DoH и AMOLED Monet" fetchpriority="high" />
+          <img src="assets/sc1.jpg" width="1600" height="900" alt="Обзор AnixartEX: плеер 2160p 4K, рейтинги Shikimori и MyAnimeList, таймер следующей серии, персонажи, DoH и AMOLED Monet" fetchpriority="high" />
         </div>
       </div>
     </section>
@@ -961,7 +985,7 @@
             <span class="feature-idx">02</span>
             <div>
               <h3>Shikimori и MyAnimeList</h3>
-              <p>Рейтинги двух сервисов и подробные карточки персонажей на странице релиза.</p>
+              <p>Рейтинги двух сервисов, таймер выхода следующей серии и подробные карточки персонажей на странице релиза.</p>
             </div>
           </article>
 
@@ -1021,19 +1045,28 @@
 
           <figure class="shot shot-compact" data-lightbox="assets/shot-sources.jpg" role="button" tabindex="0" aria-label="Открыть скриншот сторонних источников">
             <div class="shot-frame">
-              <img src="assets/shot-sources.jpg" width="720" height="770" loading="lazy" alt="Выбор озвучки и качества 4K в сторонних источниках" />
+              <img src="assets/shot-sources.jpg" width="720" height="842" loading="lazy" alt="Сторонние 4K-озвучки прямо в родном списке озвучек Anixart" />
             </div>
-            <figcaption>Сторонние источники и озвучки</figcaption>
+            <figcaption>Озвучки 4K в родном списке</figcaption>
           </figure>
         </div>
 
-        <div class="shots-grid" data-panel="shikimori" role="tabpanel" hidden>
-          <figure class="shot" data-lightbox="assets/shot-ratings.jpg" role="button" tabindex="0" aria-label="Открыть скриншот рейтингов Shikimori и MyAnimeList">
-            <div class="shot-frame">
-              <img src="assets/shot-ratings.jpg" width="720" height="1480" loading="lazy" alt="Рейтинги Shikimori и MyAnimeList на странице релиза" />
-            </div>
-            <figcaption>Рейтинги Shikimori и MAL</figcaption>
-          </figure>
+        <div class="shots-grid-shiki" data-panel="shikimori" role="tabpanel" hidden>
+          <div class="shots-stack">
+            <figure class="shot shot-next" data-lightbox="assets/shot-next-episode.jpg" role="button" tabindex="0" aria-label="Открыть скриншот таймера следующей серии">
+              <div class="shot-frame">
+                <img src="assets/shot-next-episode.jpg" width="1080" height="802" loading="lazy" alt="Блок следующей серии с обратным отсчётом по данным Shikimori" />
+              </div>
+              <figcaption>Таймер следующей серии</figcaption>
+            </figure>
+
+            <figure class="shot shot-rate" data-lightbox="assets/shot-ratings-block.jpg" role="button" tabindex="0" aria-label="Открыть скриншот рейтингов Shikimori и MyAnimeList">
+              <div class="shot-frame">
+                <img src="assets/shot-ratings-block.jpg" width="720" height="894" loading="lazy" alt="Рейтинги Shikimori и MyAnimeList с официальными логотипами на странице релиза" />
+              </div>
+              <figcaption>Рейтинги Shikimori и MAL</figcaption>
+            </figure>
+          </div>
 
           <figure class="shot" data-lightbox="assets/shot-characters.jpg" role="button" tabindex="0" aria-label="Открыть скриншот списка персонажей">
             <div class="shot-frame">
@@ -1170,7 +1203,7 @@
         </svg>
         <span>by <strong>Sh. Shirakawa</strong></span>
       </a>
-      <p class="copyright">© 2022–<span id="copyYear">2026</span> AnixartEX · Sh. Shirakawa. Все права защищены.</p>
+      <p class="copyright">© 2022–<span id="copyYear">2027</span> AnixartEX · Sh. Shirakawa. Все права защищены.</p>
       <p class="disclaimer">
         Независимый форк для Android. Права на оригинальный сервис и бренд Anixart принадлежат их правообладателям.
       </p>
@@ -1187,7 +1220,7 @@
       var copyYear = document.getElementById('copyYear');
       if (copyYear) {
         var yr = new Date().getFullYear();
-        if (yr > 2026) copyYear.textContent = String(yr);
+        if (yr > 2027) copyYear.textContent = String(yr);
       }
 
       var root = document.documentElement;
