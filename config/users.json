@@ -1,0 +1,33 @@
+{
+  "roles": {
+    "900001": {
+      "name": "Разработчик AnixartEX",
+      "color": "#8B5CF6"
+    },
+    "900002": {
+      "name": "Команда AnixartEX",
+      "color": "#10B981"
+    },
+    "900003": {
+      "name": "Поддержал AnixartEX",
+      "color": "#F59E0B"
+    }
+  },
+  "badges": {
+    "900001": {
+      "name": "Поддержка AnixartEX",
+      "description": "Выдаётся за поддержку развития форка AnixartEX",
+      "type": 1,
+      "image_url": "https://shshirakawa.github.io/AnixartEX-Lab/assets/badges/supporter.json",
+      "rarity": "LEGENDARY"
+    }
+  },
+  "users": {
+    "790852": {
+      "is_verified": true,
+      "roles": [900001],
+      "badges": [900001],
+      "selected_badge": 900001
+    }
+  }
+}
