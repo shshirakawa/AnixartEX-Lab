@@ -1,0 +1,30 @@
+{
+  "enabled": true,
+  "bulletins": [
+    {
+      "id": 900001,
+      "enabled": true,
+      "title": "Канал AnixartEX в Telegram",
+      "text": "Анонсы обновлений, новости разработки, ивенты сообщества и эксклюзивные значки — всё в одном месте.",
+      "surface": "tonal",
+      "surface_dark": "tonal",
+      "accent_light": "#7C3AED",
+      "accent_dark": "#A78BFA",
+      "dismissible": true,
+      "action": {
+        "type": 5,
+        "value": "https://t.me/anixartex_lab"
+      },
+      "buttons": [
+        {
+          "text": "Перейти в Telegram",
+          "style": "filled",
+          "action": {
+            "type": 5,
+            "value": "https://t.me/anixartex_lab"
+          }
+        }
+      ]
+    }
+  ]
+}
