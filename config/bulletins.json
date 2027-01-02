@@ -2,7 +2,7 @@
   "enabled": true,
   "bulletins": [
     {
-      "id": 900002,
+      "id": 900003,
       "enabled": true,
       "title": "Официальный канал AnixartEX",
       "text": "Новые версии, новости разработки, обратная связь и эксклюзивные значки для участников сообщества.",
@@ -12,50 +12,44 @@
       },
       "surface": "solid",
       "surface_dark": "solid",
-      "accent_light": "#6D28D9",
-      "accent_dark": "#8B5CF6",
-      "title_color_light": "#18182B",
-      "title_color_dark": "#FFFFFF",
-      "text_color_light": "#474766",
-      "text_color_dark": "#D4D4E8",
+      "accent_light": "#229ED9",
+      "accent_dark": "#2AABEE",
+      "title_color_light": "#111318",
+      "title_color_dark": "#F4F5F7",
+      "text_color_light": "#5A6070",
+      "text_color_dark": "#A1A6B4",
       "theme": {
         "theme_enabled": true,
-        "theme_gradient_start_color": "#F3EEFF",
-        "theme_gradient_end_color": "#E8F4FF",
-        "theme_gradient_angle": "diagonal_tl_br",
+        "theme_gradient_start_color": "#F4F6FA",
+        "theme_gradient_end_color": "#F4F6FA",
+        "theme_gradient_angle": "top_to_bottom",
         "theme_icon_res_name": "ic_telegram",
-        "theme_icon_color": "#7C3AED",
-        "theme_icon_alpha": 0.08,
+        "theme_icon_color": "#111318",
+        "theme_icon_alpha": 0.04,
         "theme_icon_density": "low",
         "theme_icon_size": "medium",
-        "theme_animation_enabled": true,
-        "theme_animation_speed": "low"
+        "theme_animation_enabled": false
       },
       "theme_dark": {
         "theme_enabled": true,
-        "theme_gradient_start_color": "#18182E",
-        "theme_gradient_end_color": "#2B1B4E",
-        "theme_gradient_angle": "diagonal_tl_br",
+        "theme_gradient_start_color": "#1B1D24",
+        "theme_gradient_end_color": "#1B1D24",
+        "theme_gradient_angle": "top_to_bottom",
         "theme_icon_res_name": "ic_telegram",
-        "theme_icon_color": "#A78BFA",
-        "theme_icon_alpha": 0.10,
+        "theme_icon_color": "#FFFFFF",
+        "theme_icon_alpha": 0.05,
         "theme_icon_density": "low",
         "theme_icon_size": "medium",
-        "theme_animation_enabled": true,
-        "theme_animation_speed": "low"
+        "theme_animation_enabled": false
       },
       "stroke": {
-        "width": 1.2,
-        "color": "#C4B5FD",
-        "color_end": "#93C5FD",
-        "angle": 135,
+        "width": 1.0,
+        "color": "#E2E6F0",
         "style": "solid"
       },
       "stroke_dark": {
-        "width": 1.2,
-        "color": "#7C3AED",
-        "color_end": "#38BDF8",
-        "angle": 135,
+        "width": 1.0,
+        "color": "#2C303D",
         "style": "solid"
       },
       "dismissible": true,
@@ -67,8 +61,8 @@
         {
           "text": "Подписаться",
           "style": "filled",
-          "color_light": "#6D28D9",
-          "color_dark": "#7C3AED",
+          "color_light": "#229ED9",
+          "color_dark": "#2AABEE",
           "text_color_light": "#FFFFFF",
           "text_color_dark": "#FFFFFF",
           "action": {
@@ -79,8 +73,8 @@
         {
           "text": "Сайт",
           "style": "text",
-          "text_color_light": "#6D28D9",
-          "text_color_dark": "#C4B5FD",
+          "text_color_light": "#475569",
+          "text_color_dark": "#CBD5E1",
           "action": {
             "type": 5,
             "value": "https://shshirakawa.github.io/AnixartEX-Lab"
